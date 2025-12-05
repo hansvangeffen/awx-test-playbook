@@ -1,6 +1,6 @@
 ---
 - name: AWX Test Playbook
-  hosts: all
+  hosts: 10.84.20.25
   become: yes
 
   tasks:
