@@ -1,0 +1,10 @@
+---
+- name: AWX Test Playbook
+  hosts: all
+  become: yes
+
+  tasks:
+    - name: Maak een testbestand aan
+      copy:
+        dest: /tmp/awx_test.txt
+        content: "AWX test succesvol uitgevoerd op {{ inventory_hostname }} op {{ ansible_date_time.date }} {{ ansible_date_time.time }}\n"
